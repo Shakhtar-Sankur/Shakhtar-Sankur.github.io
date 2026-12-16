@@ -24,7 +24,7 @@
 [hidden] { display: none !important; }
 :root {
   --paper: #F4EEE3; --sheet: #FBF8F1; --sheet-2: #F0E8DA;
-  --ink: #1D1A16; --ink-2: #5A5248; --ink-3: #8A8075; --rule: #D9CFBF; --rule-2: #E8E0D2;
+  --ink: #1D1A16; --ink-2: #5A5248; --ink-3: #716960; --rule: #D9CFBF; --rule-2: #E8E0D2;
   --red: #C8341B; --red-ink: #A82A14; --blue: #3D5AA8;
   --model: #C8341B; --lipi: #3D5AA8;
   --chip-a: #E9DFCC; --chip-b: #F3ECDF; --frag: #F6D9CF;
@@ -102,7 +102,7 @@ h1 em { font-style: italic; font-weight: 400; color: var(--red); }
 .stamp { position: absolute; right: 4px; bottom: -50px; z-index: 2; transform: rotate(-10deg); border: 3px solid var(--red); color: var(--red); font: 800 22px/1 var(--serif); letter-spacing: .04em; padding: 6px 12px 4px; border-radius: 6px; opacity: .85; text-transform: uppercase; mix-blend-mode: multiply; }
 :root[data-theme="dark"] .stamp { mix-blend-mode: normal; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .stamp { mix-blend-mode: normal; } }
-.stamp small { display: block; font: 600 10px var(--mono); letter-spacing: .12em; text-align: center; margin-top: 3px; }
+.stamp small { display: block; color: var(--red-ink); font: 600 10px var(--mono); letter-spacing: .12em; text-align: center; margin-top: 3px; }
 
 /* sections */
 section { padding: 52px 0 12px; }
@@ -378,7 +378,7 @@ footer .colo { font: 600 11px var(--mono); letter-spacing: .12em; text-transform
   </div>
   <div class="cite" id="cite">
     <button type="button" id="copy">Copy</button>
-<pre id="bib">@misc{kundu2026lipi,
+<pre id="bib" tabindex="0" aria-label="BibTeX citation">@misc{kundu2026lipi,
   author       = {Kundu, Sankur},
   title        = {Removing the Token Tax from an Existing Model: A Vocabulary Extension for 24 Indian Languages That Keeps Every Other Token},
   year         = {2026},
