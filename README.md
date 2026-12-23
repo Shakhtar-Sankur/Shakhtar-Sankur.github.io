@@ -19,7 +19,7 @@ domain root rather than a subpath.
 | Product | Site | Repository |
 |---|---|---|
 | Gigzen | https://shakhtar-sankur.github.io/gigzen/ | [gigzen](https://github.com/Shakhtar-Sankur/gigzen) |
-| Waggle | https://shakhtar-sankur.github.io/gigzen/waggle.html | [waggle](https://github.com/Shakhtar-Sankur/waggle) |
+| Waggle | https://shakhtar-sankur.github.io/gigzen-mobility/ | [waggle](https://github.com/Shakhtar-Sankur/waggle) |
 | Populace | https://shakhtar-sankur.github.io/populace/ | [populace](https://github.com/Shakhtar-Sankur/populace) |
 
 ## Editing
