@@ -127,7 +127,7 @@ h1{mix-blend-mode:difference;color:#fff}
 const $=i=>document.getElementById(i);
 /* the sky: real positions, kessler daily run */
 let N=0,P=new Float32Array(0),K='';const rings=[];
-const c=$('sky'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let on=false,last=0,a=1.75;
+const c=$('sky'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let on=false,last=0,a=-1.32;
 const ex=document.querySelector('.orb .x'),ey=document.querySelector('.orb .y');let S=[];const land=q=>S=q.map(r=>{const o=new Float32Array(r.length/2*3);for(let i=0,j=0;i<r.length;i+=2){const p=r[i+1]*Math.PI/180,l=r[i]*Math.PI/180;o[j++]=Math.cos(p)*Math.cos(l);o[j++]=Math.cos(p)*Math.sin(l);o[j++]=Math.sin(p)}return o});
 function draw(){const q=Math.min(devicePixelRatio||1,1.6),w=c.clientWidth,h=c.clientHeight;if(c.width!==(w*q|0)||c.height!==(h*q|0)){c.width=w*q;c.height=h*q}x.setTransform(q,0,0,q,0,0);x.clearRect(0,0,w,h);
 const m=w<861,E=m?w*.37:Math.min(h*.37,w*.245),X=m?w*.5:w*.705,bx=c.getBoundingClientRect().top,Y=m?(ex.getBoundingClientRect().bottom+ey.getBoundingClientRect().top)/2-bx:h*.5,ca=Math.cos(a),sa=Math.sin(a),ct=Math.cos(.42),st=Math.sin(.42);
